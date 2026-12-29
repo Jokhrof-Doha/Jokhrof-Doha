@@ -14,12 +14,11 @@ I am drawn to statistics because it can make visible the people an average leave
 
 ## Research
 
-**[Modern contraceptive use in Bangladesh](https://github.com/Jokhrof-Doha/contraceptive-use-bangladesh)**<br>
-Oral presentation, [2nd International Conference of Physical Sciences (ICPS 2026)](https://icps2026.sust.edu), SUST, Sylhet, 10–12 December 2026
+<h3><a href="https://github.com/Jokhrof-Doha/contraceptive-use-bangladesh"><img src="assets/study-contraceptive.svg" width="100%" alt="Modern contraceptive use in Bangladesh. Three curves of adjusted effects on modern contraceptive use. Use falls with the woman's age, most steeply after 35; it rises with age at first marriage up to about 27; and it rises sharply up to two living children, then levels off."></a></h3>
+
+**Oral presentation**, [2nd International Conference of Physical Sciences (ICPS 2026)](https://icps2026.sust.edu), SUST, Sylhet, 10–12 December 2026
 
 Two women are both thirty years old. One first married at fifteen, the other at twenty-five. A table organised by age places them side by side, yet their lives have been very different. With Anika Afrin Ridika, Sanjidul Alam and Md. Mahmudul Hasan Pranto, I studied 52,313 currently married women in the 2025 Multiple Indicator Cluster Survey to learn what such a table leaves unseen.
-
-<img src="assets/contraceptive-curves.svg" width="100%" alt="Three curves of adjusted effects on modern contraceptive use. Use falls with the woman's age, most steeply after 35; it rises with age at first marriage up to about 27; and it rises sharply up to two living children, then levels off.">
 
 - Below about age 35, use followed the **years since first marriage** more than age itself.
 - After adjustment, **18 districts**, mainly in the east, had lower use than expected and **19**, mainly in the north-west, had higher use.
@@ -27,14 +26,15 @@ Two women are both thirty years old. One first married at fifteen, the other at 
 
 [View the slides](https://github.com/Jokhrof-Doha/contraceptive-use-bangladesh/blob/main/slides/ICPS_2026_paper_286.pdf) · [See the R code](https://github.com/Jokhrof-Doha/contraceptive-use-bangladesh/tree/main/R) · [Read the abstract, page 569](https://icps2026.sust.edu/26_12_2026_ICPS_2026_Abstract_Book.pdf)
 
-**[District-level WASH vulnerability in Bangladesh](https://github.com/Jokhrof-Doha/BS_Project)**<br>
-B.S. project, March 2026
+<br>
+
+<h3><a href="https://github.com/Jokhrof-Doha/BS_Project"><img src="assets/study-wash.svg" width="100%" alt="Water, sanitation and hygiene in 64 districts. Range across 64 districts in 2019. Improved drinking water 31 to 99 percent, improved sanitation 40 to 86, basic handwashing facility 28 to 87, all three together 11 to 60."></a></h3>
+
+**B.S. project**, University of Dhaka, March 2026
 
 Safe water, a decent toilet and a place to wash one's hands are the foundations of a healthy life. In Bangladesh, they still depend greatly on where a family lives. In 2019, the share of households with improved water, improved sanitation and a basic handwashing facility together ranged from 11 percent in one district to 60 percent in another.
 
 National averages hide that distance, and I wanted it to be seen. Using the 2019 Multiple Indicator Cluster Survey, I grouped all 64 districts by the services their households have, and compared three clustering methods to test whether the pattern holds.
-
-<img src="assets/wash-range.svg" width="100%" alt="Range across 64 districts in 2019. Improved drinking water 31 to 99 percent, improved sanitation 40 to 86, basic handwashing facility 28 to 87, all three together 11 to 60.">
 
 - **28 districts** were classed as vulnerable, **33** as relatively secure and **3** as transitional.
 - Vulnerable districts gather along the southern coast, in the south-east and in the north-centre.
