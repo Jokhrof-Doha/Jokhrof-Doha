@@ -4,6 +4,7 @@
   <a href="https://github.com/Jokhrof-Doha/Jokhrof-Doha/blob/main/Jokhrof_Ahmed_Doha_CV.pdf"><img src="https://img.shields.io/badge/CV-e76624?style=for-the-badge" alt="CV"></a>
   <a href="mailto:jadoha28@isrt.ac.bd"><img src="https://img.shields.io/badge/Email-257de0?style=for-the-badge" alt="Email"></a>
   <a href="https://www.linkedin.com/in/jokhrof-ahmed-doha-b8614b261/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://jokhrof-doha.github.io"><img src="https://img.shields.io/badge/Blog-1a7f64?style=for-the-badge" alt="Blog"></a>
   <a href="https://sites.google.com/view/jokhrofdoha0042"><img src="https://img.shields.io/badge/Website-24344d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://cran.r-project.org/package=StatDeriveR"><img src="https://img.shields.io/badge/CRAN-276dc3?style=for-the-badge&logo=r&logoColor=white" alt="CRAN"></a>
 </p>
