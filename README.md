@@ -4,8 +4,8 @@
   <a href="https://github.com/Jokhrof-Doha/Jokhrof-Doha/blob/main/Jokhrof_Ahmed_Doha_CV.pdf"><img src="https://img.shields.io/badge/CV-e76624?style=for-the-badge" alt="CV"></a>
   <a href="mailto:jadoha28@isrt.ac.bd"><img src="https://img.shields.io/badge/Email-257de0?style=for-the-badge" alt="Email"></a>
   <a href="https://www.linkedin.com/in/jokhrof-ahmed-doha-b8614b261/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://jokhrof-doha.github.io"><img src="https://img.shields.io/badge/Blog-1a7f64?style=for-the-badge" alt="Blog"></a>
-  <a href="https://sites.google.com/view/jokhrofdoha0042"><img src="https://img.shields.io/badge/Website-24344d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://jokhrof-doha.github.io/blog.html"><img src="https://img.shields.io/badge/Blog-1a7f64?style=for-the-badge" alt="Blog"></a>
+  <a href="https://jokhrof-doha.github.io"><img src="https://img.shields.io/badge/Website-24344d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://cran.r-project.org/package=StatDeriveR"><img src="https://img.shields.io/badge/CRAN-276dc3?style=for-the-badge&logo=r&logoColor=white" alt="CRAN"></a>
 </p>
 
@@ -15,7 +15,7 @@ I am drawn to statistics because it can make visible the people an average leave
 
 ## Blog
 
-<a href="https://jokhrof-doha.github.io/"><img src="assets/blog-banner.svg" width="100%" alt="Does the treatment work? A series on my blog, Notes on statistics. Forty simulated trials of a drug that does nothing; ten crossed the line of significance."></a>
+<a href="https://jokhrof-doha.github.io/blog.html"><img src="assets/blog-banner.svg" width="100%" alt="Does the treatment work? A series on my blog, Notes on statistics. Forty simulated trials of a drug that does nothing; ten crossed the line of significance."></a>
 
 <p align="center">
   <a href="https://jokhrof-doha.github.io/posts/evidence/relative-risk/"><img src="assets/blog-1.svg" width="49%" alt="Epidemiology: A drug cuts risk by 31%. 31% of what?"></a>
