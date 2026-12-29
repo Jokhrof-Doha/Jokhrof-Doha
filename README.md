@@ -13,6 +13,20 @@ My academic journey began in Faridpur, at Faridpur Zilla School and Government R
 
 I am drawn to statistics because it can make visible the people an average leaves out. In biostatistics and public health, I see that as a responsibility as much as a skill, and it is the work to which I hope to devote my career.
 
+## Blog
+
+<a href="https://jokhrof-doha.github.io/"><img src="assets/blog-card.svg" width="100%" alt="Notes on statistics, my blog. Test results of forty simulated trials of a drug that does nothing; ten of them crossed the 5% limit at some moment. Click to read the blog."></a>
+
+**Does the treatment work?** A series from easy to hard:
+
+1. [A drug cuts risk by 31%. 31% of what?](https://jokhrof-doha.github.io/posts/evidence/relative-risk/)
+2. [Better in every group, worse overall](https://jokhrof-doha.github.io/posts/evidence/better-in-every-group/)
+3. [Why nobody should peek at a clinical trial](https://jokhrof-doha.github.io/posts/evidence/peeking/)
+4. [The drug worked in phase II. Will it work in phase III?](https://jokhrof-doha.github.io/posts/evidence/phase-three/)
+5. [When adjusting is wrong, and not adjusting is wrong too](https://jokhrof-doha.github.io/posts/evidence/time-varying/)
+
+[See all posts](https://jokhrof-doha.github.io/)
+
 ## Research
 
 <h3><a href="https://github.com/Jokhrof-Doha/contraceptive-use-bangladesh"><img src="assets/study-contraceptive.svg" width="100%" alt="Modern contraceptive use in Bangladesh. Three curves of adjusted effects on modern contraceptive use. Use falls with the woman's age, most steeply after 35; it rises with age at first marriage up to about 27; and it rises sharply up to two living children, then levels off."></a></h3>
