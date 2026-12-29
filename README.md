@@ -15,17 +15,15 @@ I am drawn to statistics because it can make visible the people an average leave
 
 ## Blog
 
-<a href="https://jokhrof-doha.github.io/"><img src="assets/blog-card.svg" width="100%" alt="Notes on statistics, my blog. Test results of forty simulated trials of a drug that does nothing; ten of them crossed the 5% limit at some moment. Click to read the blog."></a>
+<a href="https://jokhrof-doha.github.io/"><img src="assets/blog-banner.svg" width="100%" alt="Does the treatment work? A series on my blog, Notes on statistics. Forty simulated trials of a drug that does nothing; ten crossed the line of significance."></a>
 
-**Does the treatment work?** A series from easy to hard:
-
-1. [A drug cuts risk by 31%. 31% of what?](https://jokhrof-doha.github.io/posts/evidence/relative-risk/)
-2. [Better in every group, worse overall](https://jokhrof-doha.github.io/posts/evidence/better-in-every-group/)
-3. [Why nobody should peek at a clinical trial](https://jokhrof-doha.github.io/posts/evidence/peeking/)
-4. [The drug worked in phase II. Will it work in phase III?](https://jokhrof-doha.github.io/posts/evidence/phase-three/)
-5. [When adjusting is wrong, and not adjusting is wrong too](https://jokhrof-doha.github.io/posts/evidence/time-varying/)
-
-[See all posts](https://jokhrof-doha.github.io/)
+<p align="center">
+  <a href="https://jokhrof-doha.github.io/posts/evidence/relative-risk/"><img src="assets/blog-1.svg" width="49%" alt="Epidemiology: A drug cuts risk by 31%. 31% of what?"></a>
+  <a href="https://jokhrof-doha.github.io/posts/evidence/better-in-every-group/"><img src="assets/blog-2.svg" width="49%" alt="Causal inference: Better in every group, worse overall"></a>
+  <a href="https://jokhrof-doha.github.io/posts/evidence/peeking/"><img src="assets/blog-3.svg" width="49%" alt="Clinical trials: Why nobody should peek at a clinical trial"></a>
+  <a href="https://jokhrof-doha.github.io/posts/evidence/phase-three/"><img src="assets/blog-4.svg" width="49%" alt="Bayesian: The drug worked in phase II. Will it work in phase III?"></a>
+  <a href="https://jokhrof-doha.github.io/posts/evidence/time-varying/"><img src="assets/blog-5.svg" width="99%" alt="Causal inference: When adjusting is wrong, and not adjusting is wrong too"></a>
+</p>
 
 ## Research
 
