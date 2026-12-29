@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Jokhrof Ahmed Doha, Applied Statistics and Data Science, University of Dhaka. Scatter plot of the 64 districts of Bangladesh in two K-means clusters.">
+<img src="assets/header.svg" width="100%" alt="Jokhrof Ahmed Doha, Applied Statistics and Data Science, University of Dhaka. Biostatistics, public health and R packages.">
 
 <p align="center">
   <a href="https://github.com/Jokhrof-Doha/Jokhrof-Doha/blob/main/Jokhrof_Ahmed_Doha_CV.pdf"><img src="https://img.shields.io/badge/CV-e76624?style=for-the-badge" alt="CV"></a>
