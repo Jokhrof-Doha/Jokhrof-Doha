@@ -43,7 +43,7 @@ Two women are both thirty years old. One first married at fifteen, the other at 
 
 <br>
 
-<h3><a href="https://github.com/Jokhrof-Doha/BS_Project"><img src="assets/study-wash.svg" width="100%" alt="Water, sanitation and hygiene in 64 districts. Range across 64 districts in 2019. Improved drinking water 31 to 99 percent, improved sanitation 40 to 86, basic handwashing facility 28 to 87, all three together 11 to 60."></a></h3>
+<h3><a href="https://github.com/Jokhrof-Doha/wash-districts-bangladesh"><img src="assets/study-wash.svg" width="100%" alt="Water, sanitation and hygiene in 64 districts. Range across 64 districts in 2019. Improved drinking water 31 to 99 percent, improved sanitation 40 to 86, basic handwashing facility 28 to 87, all three together 11 to 60."></a></h3>
 
 **B.S. project**, University of Dhaka, March 2026
 
@@ -57,7 +57,7 @@ National averages hide that distance, and I wanted it to be seen. Using the 2019
 
 I remain sincerely grateful to my supervisor, Nasrin Lipi, Assistant Professor at ISRT, whose steady guidance made this work possible.
 
-[Read the report](https://github.com/Jokhrof-Doha/BS_Project/blob/main/Project_report_Doha.pdf) · [See the R code](https://github.com/Jokhrof-Doha/BS_Project/blob/main/analysis.Rmd)
+[Read the report](https://github.com/Jokhrof-Doha/wash-districts-bangladesh/blob/main/Project_report_Doha.pdf) · [See the R code](https://github.com/Jokhrof-Doha/wash-districts-bangladesh/blob/main/analysis.Rmd)
 
 ## R packages
 
@@ -102,8 +102,8 @@ Weather, air quality, solar and soil conditions for any city.</p>
 <p><code>R</code> <code>Shiny</code> <code>plotly</code> · <a href="https://jokhrof-042.shinyapps.io/weather_dashboard/">Open live</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Jokhrof-Doha/Statapp"><img src="assets/card-statsolve.jpg" width="100%" alt="StatSolve descriptive statistics page"></a>
-<p><b><a href="https://github.com/Jokhrof-Doha/Statapp">StatSolve</a></b><br>
+<a href="https://github.com/Jokhrof-Doha/StatSolve"><img src="assets/card-statsolve.jpg" width="100%" alt="StatSolve descriptive statistics page"></a>
+<p><b><a href="https://github.com/Jokhrof-Doha/StatSolve">StatSolve</a></b><br>
 17 calculators for undergraduate statistics, from t-tests to PCA and Kaplan-Meier.</p>
 <p><code>Python</code> <code>Flask</code></p>
 </td>
